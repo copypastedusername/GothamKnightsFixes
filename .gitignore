@@ -1,0 +1,12 @@
+# build outputs
+build/
+dist/
+installer/target/
+# python / tooling caches
+__pycache__/
+.ruff_cache/
+# runtime artifacts
+*.csv
+*.dmp
+*.log
+mod/**/locomotion_recon.txt

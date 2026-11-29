@@ -1,0 +1,42 @@
+# TightControls settings. Read while the game runs; a saved change applies within 1 s.
+# Format: key = value. Stock game values are in [brackets].
+# To remove a fix, use the installer (untick it and click Update, or Uninstall).
+
+# --- Enabled fixes (1 = on, 0 = off). Set by the installer. ---
+cameraFix = 1
+rawMouse = 1
+movementFix = 1
+turn180Fix = 1
+bikeFix = 1
+
+# --- Camera (cameraFix) ---
+# Camera rotation lag speed. Higher = less lag. 1000 = none. [10]
+orbitRotationLag = 1000
+# Camera follow lag speed, horizontal / vertical. Higher = tighter. [7] / [5]
+pivotLagH = 20
+pivotLagV = 15
+
+# --- Running (movementFix) ---
+# Turn rate multiplier while running. [1.0]
+turnRateMult = 1.1
+# Minimum turn rate factor at high speed. 0 = stock curve. [0]
+turnSpeedScalingMin = 0
+# Direction input smoothing. 1.0 = none. [0.5 at full input]
+inputSmoothing = 0.5
+# Delay before stopping after keys are released, seconds. [0.1]
+stopBuffer = 0.05
+# Lean into turns: blend in / blend out time, seconds. [0.65] / [0.4]
+bankIn = 0.45
+bankOut = 0.3
+
+# --- 180 degree turn (turn180Fix) ---
+# Turn animation playback speed. [1.0]
+turnAnimSpeed = 1.5
+# Delay before the turn starts, frames at 30 fps. [7 = 0.22 s]
+turnStartFrames = 1
+
+# --- Batcycle, own bike only (bikeFix) ---
+# Top speed multiplier. 1.15 = 2300. [1.0 = 2000]. The wheelie uses the same top speed.
+bikeSpeedMult = 1.15
+# Acceleration multiplier. [1.0]
+bikeAccelMult = 1.4
